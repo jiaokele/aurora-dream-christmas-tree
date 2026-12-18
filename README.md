@@ -6,6 +6,13 @@ A full-screen, UI-free 3D WebGL particle installation built with **React**, **Th
 
 ---
 
+## Live Preview & Standalone HTML / 在线预览与离线单文件
+
+- **Online Demo (GitHub Pages)**: https://jiaokele.github.io/aurora-dream-christmas-tree/
+- **Offline Single-File HTML**: Download `aurora-dream-christmas-tree.html` from [Releases](https://github.com/jiaokele/aurora-dream-christmas-tree/releases) and double-click to open directly in any modern browser (zero server, zero internet required).
+
+---
+
 ## Core Features / 核心特性
 
 ### 1. Four Randomized Cinematic Intros / 四套随机电影入场剧本
@@ -56,6 +63,12 @@ Build for production:
 ```bash
 npm run build
 npm run preview
+```
+
+Build a self-contained offline single-file HTML (`dist-single/aurora-dream-christmas-tree.html`, double-click runnable via `file://`):
+
+```bash
+npm run build:single
 ```
 
 ### Optional Preview Query Parameters / 可选定向预览参数
